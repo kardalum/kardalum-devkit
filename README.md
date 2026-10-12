@@ -4,9 +4,6 @@ The plugin developer kit for [Kardalum](https://kardalum.com), the free
 CMS: scaffold, validate, build and publish Kardalum plugins. Everything
 runs from npm; no source checkout is needed.
 
-The packages publish under these names in the next release; until then
-the commands below print a reservation notice.
-
 This repository is the official home for **plugin development questions
 and bug reports**: open an [issue](../../issues) here.
 

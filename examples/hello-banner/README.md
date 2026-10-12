@@ -9,10 +9,6 @@ npm create kardalum-plugin@latest hello-banner -- --name "Hello Banner" --type s
 Every file is kept as generated, so you can see what the tool gives you,
 except this README, which was edited after scaffolding.
 
-No lockfile is committed yet: the packages it depends on publish under
-these names in the next release, and until then `npm install` cannot
-resolve them.
-
 ## Commands
 
 - `npm run dev`: Vite dev server for your plugin's views. The sandbox
