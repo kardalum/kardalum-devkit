@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { federation } from '@module-federation/vite'
+import { kardalumLocales } from 'kardalum/vite'
 
 export default defineConfig({
   plugins: [
@@ -25,6 +26,10 @@ export default defineConfig({
         '@kardalum/plugin-sdk': { singleton: true, requiredVersion: '*' },
       },
     }),
+    // Keeps locales/ beside remoteEntry.js on every build and rebuild: the
+    // admin fetches your plugin's strings from there, and kardalum dev
+    // serves the built dist/ folder.
+    kardalumLocales(),
   ],
   build: {
     target: 'chrome89',

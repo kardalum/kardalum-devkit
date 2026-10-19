@@ -13,7 +13,7 @@
     "plugin:pack": "kardalum plugin pack"
   },
   "dependencies": {
-    "@kardalum/plugin-sdk": "^0.15.0"
+    "@kardalum/plugin-sdk": "^0.16.0"
   },
   "peerDependencies": {
     "react": "^19.0.0",
@@ -24,7 +24,7 @@
     "@types/react": "19.2.17",
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "4.7.0",
-    "kardalum": "^0.15.0",
+    "kardalum": "^0.16.0",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "typescript": "6.0.3",

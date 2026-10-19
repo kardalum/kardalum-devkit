@@ -9,7 +9,7 @@ const plugin: PluginManifest = {
   description: 'Minimal example plugin: adds a hello banner admin section',
   author: 'Kardalum examples',
   license: 'MIT',
-  cmsVersion: '^0.15.0',
+  cmsVersion: '^0.16.0',
   databaseCompatibility: {
     storageType: 'simple',
     supported: ['postgresql', 'mysql', 'sqlite'],
@@ -74,8 +74,8 @@ const plugin: PluginManifest = {
     ],
     // Document types this plugin provisions at install (the server mints
     // ids). Remove this array entirely if your plugin doesn't need one.
-    // The datatypeId below is the built-in Text data type's id
-    // (packages/api-schemas/src/data-type-config.schema.ts).
+    // The datatypeId below is the built-in Text data type's id, the same
+    // on every Kardalum install.
     documentTypes: [
       {
         name: 'Example Item',
