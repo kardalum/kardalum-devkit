@@ -17,7 +17,7 @@ Leave out the flags to be asked for each one. Then, in `my-plugin`:
 
 ```sh
 npm install
-npm run sandbox           # a local Kardalum with your plugin installed
+npm run sandbox           # a local Kardalum running your plugin; the first run offers its install screen
 npm run plugin:validate   # the checks a plugin passes before it can be published
 npx kardalum plugin publish
 ```
@@ -34,7 +34,7 @@ $env:KARDALUM_PUBLISH_TOKEN = "<your token>"    # PowerShell
 ```
 
 Publishing submits the plugin for review on the marketplace at
-<https://marketplace.kardalum.com>; create a developer account there and
+<https://dev.kardalum.com>; create a developer account there and
 generate a publish token first. Set the token in your own shell or CI
 secret store, never in a repository.
 

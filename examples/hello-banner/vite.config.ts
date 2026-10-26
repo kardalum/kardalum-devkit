@@ -20,10 +20,11 @@ export default defineConfig({
       // Mirror of the Kardalum admin host's singletons: at runtime the
       // plugin's react/SDK imports resolve to the HOST's copies: same
       // registry, same context hooks. Never remove these.
+      // import: false means the host provides these, so the bundle carries no copy.
       shared: {
-        react: { singleton: true },
-        'react-dom': { singleton: true },
-        '@kardalum/plugin-sdk': { singleton: true, requiredVersion: '*' },
+        react: { singleton: true, import: false },
+        'react-dom': { singleton: true, import: false },
+        '@kardalum/plugin-sdk': { singleton: true, requiredVersion: '*', import: false },
       },
     }),
     // Keeps locales/ beside remoteEntry.js on every build and rebuild: the

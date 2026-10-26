@@ -21,7 +21,7 @@ except this README, which was edited after scaffolding.
   Kardalum registry runs at install time. Extend this file as you add
   contributions; don't delete it.
 - `npm run sandbox`: `kardalum dev start`, a local Kardalum CMS with your
-  plugin installed
+  plugin attached and ready to install from the sandbox admin
 - `npm run plugin:validate`: `kardalum plugin validate`, the local checks
   a plugin passes before it can be published
 - `npm run plugin:pack`: `kardalum plugin pack`, builds the installable
@@ -42,6 +42,8 @@ except this README, which was edited after scaffolding.
 - Docs pages live in `docs/` and are declared in the manifest's `docs`;
   `npm run plugin:validate` says which pages your manifest requires.
 - Keep `react`, `react-dom` and `@kardalum/plugin-sdk` in vite.config.ts's
-  `shared` block: your views run against the HOST's copies at runtime.
+  `shared` block, each with `import: false`: the host provides them, your
+  views run against the HOST's copies at runtime, and the bundle carries no
+  copy of them.
 - The plugin guide, the manifest reference and the CLI reference are at
   [docs.kardalum.com](https://docs.kardalum.com/v1/learn/build-a-plugin/).

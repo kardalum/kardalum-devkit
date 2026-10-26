@@ -9,7 +9,7 @@ const plugin: PluginManifest = {
   description: 'Minimal example plugin: adds a hello banner admin section',
   author: 'Kardalum examples',
   license: 'MIT',
-  cmsVersion: '^0.16.0',
+  cmsVersion: '^0.17.0',
   databaseCompatibility: {
     storageType: 'simple',
     supported: ['postgresql', 'mysql', 'sqlite'],
@@ -18,13 +18,11 @@ const plugin: PluginManifest = {
   // the install screen shows these labels to the operator.
   actions: [
     { id: 'com.example.hello-banner.section.view', label: 'Open the Hello Banner section' },
-    { id: 'com.example.hello-banner.status.view', label: 'View the Hello Banner status widget' },
-    { id: 'com.example.hello-banner.tree.open', label: 'Open Hello Banner from the content tree' },
+    { id: 'com.example.hello-banner.status.view', label: 'Read the Hello Banner status' },
   ],
   // Pages shown on this plugin's docs page. The setup page is required
-  // because the plugin declares documentTypes below; add a configuration
-  // page if you declare settingsPages. `kardalum plugin validate` says
-  // which pages the manifest requires.
+  // because the plugin declares documentTypes below. `kardalum plugin
+  // validate` says which pages the manifest requires.
   docs: [
     { role: 'overview', path: 'README.md', title: 'Hello Banner' },
     { role: 'setup', path: 'docs/setup.md', title: 'Setting up' },
@@ -47,29 +45,20 @@ const plugin: PluginManifest = {
         action: 'com.example.hello-banner.section.view',
       },
     ],
+    // Any plugin may declare any contribution, so a section plugin can own
+    // an API route: the status its screen could show, or the data behind
+    // it. Mounted under /api/plugins/com.example.hello-banner/… by the host, so two
+    // plugins can never collide on a path. `access` is spelled out although
+    // 'admin' is the default: a signed-in session whose role holds the
+    // route's `action`. Widen it to 'apiKey' or 'public' only for callers
+    // that are not an admin's browser.
     apiRoutes: [
       {
         method: 'GET',
-        // Mounted under /api/plugins/com.example.hello-banner/… by the host, so two
-        // plugins can never collide on a path.
         path: '/status',
+        access: 'admin',
         action: 'com.example.hello-banner.status.view',
         handler: () => ({ ok: true }),
-      },
-    ],
-    // Any plugin may declare any contribution, so a section plugin can
-    // add its own entry to the content tree's context menu. This is
-    // usually how an editor gets from a node into the screen your
-    // section owns.
-    contentTreeActions: [
-      {
-        id: 'hello-banner-open',
-        label: 'Open in Hello Banner',
-        action: 'com.example.hello-banner.tree.open',
-        onSelect: (nodeId: string) => {
-          // Replace with whatever your section does with the node.
-          console.log('Hello Banner: selected', nodeId)
-        },
       },
     ],
     // Document types this plugin provisions at install (the server mints
