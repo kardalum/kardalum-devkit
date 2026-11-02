@@ -39,7 +39,7 @@ generate a publish token first. Set the token in your own shell or CI
 secret store, never in a repository.
 
 The plugin guide, the manifest reference and the CLI reference are at
-<https://docs.kardalum.com>.
+<https://dev.kardalum.com/docs/>.
 
 ## Example plugin
 

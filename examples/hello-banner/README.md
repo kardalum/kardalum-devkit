@@ -46,4 +46,4 @@ except this README, which was edited after scaffolding.
   views run against the HOST's copies at runtime, and the bundle carries no
   copy of them.
 - The plugin guide, the manifest reference and the CLI reference are at
-  [docs.kardalum.com](https://docs.kardalum.com/v1/learn/build-a-plugin/).
+  [dev.kardalum.com/docs](https://dev.kardalum.com/docs/v1/learn/build-a-plugin/).

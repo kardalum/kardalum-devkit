@@ -77,4 +77,4 @@ not how to build it.
 ## Where to go from here
 
 The plugin guide, the manifest reference and the CLI reference are at
-[docs.kardalum.com](https://docs.kardalum.com/v1/learn/build-a-plugin/).
+[dev.kardalum.com/docs](https://dev.kardalum.com/docs/v1/learn/build-a-plugin/).
