@@ -9,7 +9,7 @@ const plugin: PluginManifest = {
   description: 'Minimal example plugin: adds a hello banner admin section',
   author: 'Kardalum examples',
   license: 'MIT',
-  cmsVersion: '^0.18.0',
+  cmsVersion: '^0.19.0',
   databaseCompatibility: {
     storageType: 'simple',
     supported: ['postgresql', 'mysql', 'sqlite'],
