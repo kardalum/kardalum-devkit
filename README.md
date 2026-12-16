@@ -34,12 +34,12 @@ $env:KARDALUM_PUBLISH_TOKEN = "<your token>"    # PowerShell
 ```
 
 Publishing submits the plugin for review on the marketplace at
-<https://dev.kardalum.com>; create a developer account there and
+<https://kardalum.com>; create a developer account there and
 generate a publish token first. Set the token in your own shell or CI
 secret store, never in a repository.
 
 The plugin guide, the manifest reference and the CLI reference are at
-<https://dev.kardalum.com/docs/>.
+<https://kardalum.com/docs/>.
 
 ## Example plugin
 

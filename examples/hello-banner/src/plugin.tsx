@@ -9,7 +9,7 @@ const plugin: PluginManifest = {
   description: 'Minimal example plugin: adds a hello banner admin section',
   author: 'Kardalum examples',
   license: 'MIT',
-  cmsVersion: '^0.19.0',
+  cmsVersion: '^1.0.0',
   databaseCompatibility: {
     storageType: 'simple',
     supported: ['postgresql', 'mysql', 'sqlite'],
@@ -72,7 +72,7 @@ const plugin: PluginManifest = {
         kind: 'page',
         fields: [{ id: 'title', name: 'Title', datatypeId: 'b1e00000-0000-4000-8000-000000000001' }],
         tabs: [],
-        treeRules: { allowedAtRoot: true, allowedParentTypes: [], allowedChildTypes: [] },
+        treeRules: { allowedAtRoot: true, allowedParents: 'any', allowedChildren: 'any' },
       },
     ],
   },

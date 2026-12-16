@@ -8,7 +8,7 @@ and the plugin toolchain's issue tracker.
 - **A bug in the scaffolder, the CLI or the SDK, or a feature request**:
   open an [issue](../../issues), using the template that fits.
 - **A problem using Kardalum itself**: the
-  [kardalum-starter issues](https://github.com/kardalum/kardalum-starter/issues).
+  [Kardalum feedback issues](https://github.com/kardalum/feedback/issues/new/choose).
 - **A security vulnerability**: never in public. Follow
   [SECURITY.md](SECURITY.md).
 
